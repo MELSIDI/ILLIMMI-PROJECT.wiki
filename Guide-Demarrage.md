@@ -10,7 +10,7 @@ Ce guide couvre l'installation et le lancement complet d'ILLIMMI sur votre poste
 | :--- | :--- |
 | **Système** | Windows 10/11 (recommandé pour `audio-service` natif), Linux ou macOS |
 | **Flutter / Dart** | Flutter 3.x / Dart 3.x |
-| **Audio local** | `ffmpeg` dans le `PATH`, Piper TTS et `whisper.cpp` (voir [`docs/LOCAL_AUDIO_SETUP.md`](https://github.com/MELSIDI/ILLIMMI-PROJECT/blob/main/docs/LOCAL_AUDIO_SETUP.md)) |
+| **Audio local** | `ffmpeg` dans le `PATH`, Piper TTS et `whisper.cpp` ([archive Windows x64 `whispercpp_win64_bin.zip` sur Drive](https://drive.google.com/file/d/1pmrFs-YmT8CEQl1x3w7CwJkRi5egHpIw/view?usp=sharing) + modèle `ggml-small.bin` — voir [`docs/LOCAL_AUDIO_SETUP.md`](https://github.com/MELSIDI/ILLIMMI-PROJECT/blob/main/docs/LOCAL_AUDIO_SETUP.md)) |
 | **Docker** | Docker Desktop + Docker Compose v2+ |
 | **Clé API IA** | `GEMINI_API_KEY` (ou `OPENROUTER_API_KEY` / client compatible `LlmClient`) |
 
